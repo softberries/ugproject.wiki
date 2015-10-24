@@ -13,4 +13,6 @@ The aim of this project is to execute some queries against the dataset using som
 ## Contributors
 
 * Krzysztof Grajek
-* 
+* Maciej Rudnicki
+*
+*
