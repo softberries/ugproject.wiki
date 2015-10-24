@@ -15,4 +15,4 @@ The aim of this project is to execute some queries against the dataset using som
 * Krzysztof Grajek
 * Maciej Rudnicki
 *
-*
+* Michał Jakóbowski ( ͡° ͜ʖ ͡°)
